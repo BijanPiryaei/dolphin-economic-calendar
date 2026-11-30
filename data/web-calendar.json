@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-11-29T23:10:48+03:30",
+  "updated_at": "2026-11-30T23:10:45+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-11-29",
-    "jalali": "یکشنبه 8 آذر 1405",
-    "events": []
-  },
-  "tomorrow": {
     "date": "2026-11-30",
     "jalali": "دوشنبه 9 آذر 1405",
     "events": [
@@ -66,6 +61,67 @@
         "actual": "-",
         "forecast": "-",
         "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-01",
+    "jalali": "سه‌شنبه 10 آذر 1405",
+    "events": [
+      {
+        "time": "11:45",
+        "currency": "AUD",
+        "title": "بانک مرکزی استرالیا (RBA Gov Bullock Speaks)",
+        "title_en": "RBA Gov Bullock Speaks",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "13:30",
+        "currency": "EUR",
+        "title": "Core CPI Flash Estimate y/y",
+        "title_en": "Core CPI Flash Estimate y/y",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "2.6%",
+        "previous": "2.5%"
+      },
+      {
+        "time": "13:30",
+        "currency": "EUR",
+        "title": "CPI Flash Estimate y/y",
+        "title_en": "CPI Flash Estimate y/y",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "3.8%",
+        "previous": "4.0%"
+      },
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "شاخص مدیران خرید تولید ISM",
+        "title_en": "ISM Manufacturing PMI",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "55.2",
+        "previous": "55.5"
+      },
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "JOLTS Job Openings",
+        "title_en": "JOLTS Job Openings",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "7.49M",
+        "previous": "7.52M"
       }
     ]
   },
