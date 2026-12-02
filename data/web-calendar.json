@@ -1,70 +1,9 @@
 {
-  "updated_at": "2026-12-01T23:10:43+03:30",
+  "updated_at": "2026-12-02T23:10:46+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-01",
-    "jalali": "سه‌شنبه 10 آذر 1405",
-    "events": [
-      {
-        "time": "11:45",
-        "currency": "AUD",
-        "title": "بانک مرکزی استرالیا (RBA Gov Bullock Speaks)",
-        "title_en": "RBA Gov Bullock Speaks",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
-        "time": "13:30",
-        "currency": "EUR",
-        "title": "Core CPI Flash Estimate y/y",
-        "title_en": "Core CPI Flash Estimate y/y",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "2.6%",
-        "previous": "2.5%"
-      },
-      {
-        "time": "13:30",
-        "currency": "EUR",
-        "title": "CPI Flash Estimate y/y",
-        "title_en": "CPI Flash Estimate y/y",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "3.8%",
-        "previous": "4.0%"
-      },
-      {
-        "time": "18:30",
-        "currency": "USD",
-        "title": "شاخص مدیران خرید تولید ISM",
-        "title_en": "ISM Manufacturing PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "55.0",
-        "previous": "55.5"
-      },
-      {
-        "time": "18:30",
-        "currency": "USD",
-        "title": "JOLTS Job Openings",
-        "title_en": "JOLTS Job Openings",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "7.44M",
-        "previous": "7.52M"
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-02",
     "jalali": "چهارشنبه 11 آذر 1405",
     "events": [
@@ -100,6 +39,34 @@
         "actual": "-",
         "forecast": "-",
         "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-03",
+    "jalali": "پنجشنبه 12 آذر 1405",
+    "events": [
+      {
+        "time": "12:30",
+        "currency": "EUR",
+        "title": "بانک مرکزی اروپا (ECB President Lagarde Speaks)",
+        "title_en": "ECB President Lagarde Speaks",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "شاخص مدیران خرید خدمات ISM",
+        "title_en": "ISM Services PMI",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "54.6",
+        "previous": "54.5"
       }
     ]
   },
