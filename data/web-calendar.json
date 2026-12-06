@@ -1,17 +1,22 @@
 {
-  "updated_at": "2026-12-03T23:10:41+03:30",
+  "updated_at": "2026-12-06T23:10:40+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-03",
-    "jalali": "پنجشنبه 12 آذر 1405",
+    "date": "2026-12-06",
+    "jalali": "یکشنبه 15 آذر 1405",
+    "events": []
+  },
+  "tomorrow": {
+    "date": "2026-12-07",
+    "jalali": "دوشنبه 16 آذر 1405",
     "events": [
       {
-        "time": "12:30",
-        "currency": "EUR",
-        "title": "بانک مرکزی اروپا (ECB President Lagarde Speaks)",
-        "title_en": "ECB President Lagarde Speaks",
+        "time": "12:45",
+        "currency": "GBP",
+        "title": "بانک مرکزی انگلستان (BOE Gov Bailey Speaks)",
+        "title_en": "BOE Gov Bailey Speaks",
         "importance": 2,
         "importance_fa": "مهم",
         "actual": "-",
@@ -19,98 +24,15 @@
         "previous": "-"
       },
       {
-        "time": "18:30",
-        "currency": "USD",
-        "title": "شاخص مدیران خرید خدمات ISM",
-        "title_en": "ISM Services PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "54.6",
-        "previous": "54.5"
-      }
-    ]
-  },
-  "tomorrow": {
-    "date": "2026-12-04",
-    "jalali": "جمعه 13 آذر 1405",
-    "events": [
-      {
         "time": "17:00",
-        "currency": "USD",
-        "title": "Average Hourly Earnings m/m",
-        "title_en": "Average Hourly Earnings m/m",
+        "currency": "EUR",
+        "title": "بانک مرکزی اروپا (ECB President-Designate Hernandez de Cos Speaks)",
+        "title_en": "ECB President-Designate Hernandez de Cos Speaks",
         "importance": 3,
         "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.3%",
-        "previous": "0.4%"
-      },
-      {
-        "time": "17:00",
-        "currency": "CAD",
-        "title": "Employment Change",
-        "title_en": "Employment Change",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "19.2K",
-        "previous": "-4.7K"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "اشتغال غیرکشاورزی (Non-Farm Employment Change)",
-        "title_en": "Non-Farm Employment Change",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "time": "17:00",
-        "currency": "CAD",
-        "title": "نرخ بیکاری",
-        "title_en": "Unemployment Rate",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "6.7%",
-        "previous": "6.7%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "نرخ بیکاری",
-        "title_en": "Unemployment Rate",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "4.1%",
-        "previous": "4.1%"
-      },
-      {
-        "time": "18:30",
-        "currency": "USD",
-        "title": "Prelim UoM Consumer Sentiment",
-        "title_en": "Prelim UoM Consumer Sentiment",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "53.4",
-        "previous": "51.0"
-      },
-      {
-        "time": "18:30",
-        "currency": "USD",
-        "title": "Prelim UoM Inflation Expectations",
-        "title_en": "Prelim UoM Inflation Expectations",
-        "importance": 2,
-        "importance_fa": "مهم",
         "actual": "-",
         "forecast": "-",
-        "previous": "4.3%"
+        "previous": "-"
       }
     ]
   },
