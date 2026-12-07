@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-06T23:10:40+03:30",
+  "updated_at": "2026-12-07T23:10:40+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-06",
-    "jalali": "یکشنبه 15 آذر 1405",
-    "events": []
-  },
-  "tomorrow": {
     "date": "2026-12-07",
     "jalali": "دوشنبه 16 آذر 1405",
     "events": [
@@ -28,6 +23,45 @@
         "currency": "EUR",
         "title": "بانک مرکزی اروپا (ECB President-Designate Hernandez de Cos Speaks)",
         "title_en": "ECB President-Designate Hernandez de Cos Speaks",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-08",
+    "jalali": "سه‌شنبه 17 آذر 1405",
+    "events": [
+      {
+        "time": "07:00",
+        "currency": "AUD",
+        "title": "Cash Rate",
+        "title_en": "Cash Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.85%",
+        "previous": "4.85%"
+      },
+      {
+        "time": "07:00",
+        "currency": "AUD",
+        "title": "بانک مرکزی استرالیا (RBA Rate Statement)",
+        "title_en": "RBA Rate Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "08:00",
+        "currency": "AUD",
+        "title": "بانک مرکزی استرالیا (RBA Press Conference)",
+        "title_en": "RBA Press Conference",
         "importance": 3,
         "importance_fa": "بسیارمهم",
         "actual": "-",
