@@ -1,37 +1,9 @@
 {
-  "updated_at": "2026-12-07T23:10:40+03:30",
+  "updated_at": "2026-12-08T23:10:38+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-07",
-    "jalali": "دوشنبه 16 آذر 1405",
-    "events": [
-      {
-        "time": "12:45",
-        "currency": "GBP",
-        "title": "بانک مرکزی انگلستان (BOE Gov Bailey Speaks)",
-        "title_en": "BOE Gov Bailey Speaks",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
-        "time": "17:00",
-        "currency": "EUR",
-        "title": "بانک مرکزی اروپا (ECB President-Designate Hernandez de Cos Speaks)",
-        "title_en": "ECB President-Designate Hernandez de Cos Speaks",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-08",
     "jalali": "سه‌شنبه 17 آذر 1405",
     "events": [
@@ -62,6 +34,155 @@
         "currency": "AUD",
         "title": "بانک مرکزی استرالیا (RBA Press Conference)",
         "title_en": "RBA Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "18:00",
+        "currency": "USD",
+        "title": "Treasury Sec Bessent Speaks",
+        "title_en": "Treasury Sec Bessent Speaks",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-09",
+    "jalali": "چهارشنبه 18 آذر 1405",
+    "events": [
+      {
+        "time": "04:30",
+        "currency": "NZD",
+        "title": "Official Cash Rate",
+        "title_en": "Official Cash Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "3.00%",
+        "previous": "2.75%"
+      },
+      {
+        "time": "04:30",
+        "currency": "NZD",
+        "title": "RBNZ Monetary Policy Statement",
+        "title_en": "RBNZ Monetary Policy Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "04:30",
+        "currency": "NZD",
+        "title": "RBNZ Rate Statement",
+        "title_en": "RBNZ Rate Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "05:30",
+        "currency": "NZD",
+        "title": "RBNZ Press Conference",
+        "title_en": "RBNZ Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "12:40",
+        "currency": "EUR",
+        "title": "بانک مرکزی اروپا (ECB President Lagarde Speaks)",
+        "title_en": "ECB President Lagarde Speaks",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "18:15",
+        "currency": "CAD",
+        "title": "BOC Rate Statement",
+        "title_en": "BOC Rate Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "18:15",
+        "currency": "CAD",
+        "title": "Overnight Rate",
+        "title_en": "Overnight Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "2.75%",
+        "previous": "2.50%"
+      },
+      {
+        "time": "19:00",
+        "currency": "CAD",
+        "title": "BOC Press Conference",
+        "title_en": "BOC Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "22:30",
+        "currency": "USD",
+        "title": "Federal Funds Rate",
+        "title_en": "Federal Funds Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "time": "22:30",
+        "currency": "USD",
+        "title": "کمیته بازار آزاد فدرال رزرو (FOMC Economic Projections)",
+        "title_en": "FOMC Economic Projections",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "22:30",
+        "currency": "USD",
+        "title": "بیانیه کمیته بازار آزاد فدرال رزرو",
+        "title_en": "FOMC Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "23:00",
+        "currency": "USD",
+        "title": "کمیته بازار آزاد فدرال رزرو (FOMC Press Conference)",
+        "title_en": "FOMC Press Conference",
         "importance": 3,
         "importance_fa": "بسیارمهم",
         "actual": "-",
