@@ -1,59 +1,9 @@
 {
-  "updated_at": "2026-12-08T23:10:38+03:30",
+  "updated_at": "2026-12-09T23:10:44+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-08",
-    "jalali": "سه‌شنبه 17 آذر 1405",
-    "events": [
-      {
-        "time": "07:00",
-        "currency": "AUD",
-        "title": "Cash Rate",
-        "title_en": "Cash Rate",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "4.85%",
-        "previous": "4.85%"
-      },
-      {
-        "time": "07:00",
-        "currency": "AUD",
-        "title": "بانک مرکزی استرالیا (RBA Rate Statement)",
-        "title_en": "RBA Rate Statement",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
-        "time": "08:00",
-        "currency": "AUD",
-        "title": "بانک مرکزی استرالیا (RBA Press Conference)",
-        "title_en": "RBA Press Conference",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
-        "time": "18:00",
-        "currency": "USD",
-        "title": "Treasury Sec Bessent Speaks",
-        "title_en": "Treasury Sec Bessent Speaks",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-09",
     "jalali": "چهارشنبه 18 آذر 1405",
     "events": [
@@ -188,6 +138,89 @@
         "actual": "-",
         "forecast": "-",
         "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-10",
+    "jalali": "پنجشنبه 19 آذر 1405",
+    "events": [
+      {
+        "time": "12:00",
+        "currency": "CHF",
+        "title": "SNB Monetary Policy Assessment",
+        "title_en": "SNB Monetary Policy Assessment",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "12:00",
+        "currency": "CHF",
+        "title": "SNB Policy Rate",
+        "title_en": "SNB Policy Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.00%",
+        "previous": "0.00%"
+      },
+      {
+        "time": "12:30",
+        "currency": "CHF",
+        "title": "SNB Press Conference",
+        "title_en": "SNB Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "Core CPI m/m",
+        "title_en": "Core CPI m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "Core CPI y/y",
+        "title_en": "Core CPI y/y",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "CPI m/m",
+        "title_en": "CPI m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "CPI y/y",
+        "title_en": "CPI y/y",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "3.7%",
+        "previous": "3.7%"
       }
     ]
   },
