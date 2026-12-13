@@ -1,116 +1,60 @@
 {
-  "updated_at": "2026-12-10T23:10:44+03:30",
+  "updated_at": "2026-12-13T23:10:41+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-10",
-    "jalali": "پنجشنبه 19 آذر 1405",
+    "date": "2026-12-13",
+    "jalali": "یکشنبه 22 آذر 1405",
+    "events": []
+  },
+  "tomorrow": {
+    "date": "2026-12-14",
+    "jalali": "دوشنبه 23 آذر 1405",
     "events": [
       {
-        "time": "12:00",
-        "currency": "CHF",
-        "title": "SNB Monetary Policy Assessment",
-        "title_en": "SNB Monetary Policy Assessment",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
-        "time": "12:00",
-        "currency": "CHF",
-        "title": "SNB Policy Rate",
-        "title_en": "SNB Policy Rate",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.00%",
-        "previous": "0.00%"
-      },
-      {
-        "time": "12:30",
-        "currency": "CHF",
-        "title": "SNB Press Conference",
-        "title_en": "SNB Press Conference",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      },
-      {
         "time": "17:00",
-        "currency": "USD",
-        "title": "Core CPI m/m",
-        "title_en": "Core CPI m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "Core CPI y/y",
-        "title_en": "Core CPI y/y",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "2.9%",
-        "previous": "2.6%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
+        "currency": "CAD",
         "title": "CPI m/m",
         "title_en": "CPI m/m",
         "importance": 3,
         "importance_fa": "بسیارمهم",
         "actual": "-",
-        "forecast": "-0.1%",
-        "previous": "0.4%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "CPI y/y",
-        "title_en": "CPI y/y",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "3.7%",
-        "previous": "3.7%"
-      }
-    ]
-  },
-  "tomorrow": {
-    "date": "2026-12-11",
-    "jalali": "جمعه 20 آذر 1405",
-    "events": [
-      {
-        "time": "10:30",
-        "currency": "GBP",
-        "title": "تولید ناخالص داخلی (GDP m/m)",
-        "title_en": "GDP m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.1%",
+        "forecast": "-0.4%",
         "previous": "0.2%"
       },
       {
-        "time": "22:30",
-        "currency": "USD",
-        "title": "کمیته بازار آزاد فدرال رزرو (FOMC Member Waller Speaks)",
-        "title_en": "FOMC Member Waller Speaks",
+        "time": "17:00",
+        "currency": "CAD",
+        "title": "Median CPI y/y",
+        "title_en": "Median CPI y/y",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "2.1%",
+        "previous": "2.0%"
+      },
+      {
+        "time": "17:00",
+        "currency": "CAD",
+        "title": "Trimmed CPI y/y",
+        "title_en": "Trimmed CPI y/y",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "1.9%",
+        "previous": "1.8%"
+      },
+      {
+        "time": "17:00",
+        "currency": "CAD",
+        "title": "Common CPI y/y",
+        "title_en": "Common CPI y/y",
         "importance": 2,
         "importance_fa": "مهم",
         "actual": "-",
-        "forecast": "-",
-        "previous": "-"
+        "forecast": "2.6%",
+        "previous": "2.5%"
       }
     ]
   },
