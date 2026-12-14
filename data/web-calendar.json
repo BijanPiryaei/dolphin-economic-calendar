@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-13T23:10:41+03:30",
+  "updated_at": "2026-12-14T23:10:42+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-13",
-    "jalali": "یکشنبه 22 آذر 1405",
-    "events": []
-  },
-  "tomorrow": {
     "date": "2026-12-14",
     "jalali": "دوشنبه 23 آذر 1405",
     "events": [
@@ -44,17 +39,67 @@
         "actual": "-",
         "forecast": "1.9%",
         "previous": "1.8%"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-15",
+    "jalali": "سه‌شنبه 24 آذر 1405",
+    "events": [
+      {
+        "time": "10:30",
+        "currency": "GBP",
+        "title": "نرخ بیکاری",
+        "title_en": "Unemployment Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.6%",
+        "previous": "4.6%"
       },
       {
-        "time": "17:00",
-        "currency": "CAD",
-        "title": "Common CPI y/y",
-        "title_en": "Common CPI y/y",
+        "time": "10:30",
+        "currency": "GBP",
+        "title": "Average Earnings Index 3m/y",
+        "title_en": "Average Earnings Index 3m/y",
         "importance": 2,
         "importance_fa": "مهم",
         "actual": "-",
-        "forecast": "2.6%",
-        "previous": "2.5%"
+        "forecast": "3.4%",
+        "previous": "3.6%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "Core PPI m/m",
+        "title_en": "Core PPI m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "PPI m/m",
+        "title_en": "PPI m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "time": "22:50",
+        "currency": "CAD",
+        "title": "BOC Gov Macklem Speaks",
+        "title_en": "BOC Gov Macklem Speaks",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
       }
     ]
   },
