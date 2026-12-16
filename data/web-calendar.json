@@ -1,70 +1,9 @@
 {
-  "updated_at": "2026-12-15T23:10:38+03:30",
+  "updated_at": "2026-12-16T23:10:37+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-15",
-    "jalali": "سه‌شنبه 24 آذر 1405",
-    "events": [
-      {
-        "time": "10:30",
-        "currency": "GBP",
-        "title": "نرخ بیکاری",
-        "title_en": "Unemployment Rate",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "4.6%",
-        "previous": "4.6%"
-      },
-      {
-        "time": "10:30",
-        "currency": "GBP",
-        "title": "Average Earnings Index 3m/y",
-        "title_en": "Average Earnings Index 3m/y",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "3.4%",
-        "previous": "3.6%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "Core PPI m/m",
-        "title_en": "Core PPI m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.2%",
-        "previous": "0.3%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "PPI m/m",
-        "title_en": "PPI m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-0.1%",
-        "previous": "0.3%"
-      },
-      {
-        "time": "22:50",
-        "currency": "CAD",
-        "title": "BOC Gov Macklem Speaks",
-        "title_en": "BOC Gov Macklem Speaks",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "-",
-        "previous": "-"
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-16",
     "jalali": "چهارشنبه 25 آذر 1405",
     "events": [
@@ -166,6 +105,133 @@
         "actual": "-",
         "forecast": "0.0%",
         "previous": "0.2%"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-17",
+    "jalali": "پنجشنبه 26 آذر 1405",
+    "events": [
+      {
+        "time": "01:15",
+        "currency": "NZD",
+        "title": "تولید ناخالص داخلی (GDP q/q)",
+        "title_en": "GDP q/q",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.5%",
+        "previous": "0.2%"
+      },
+      {
+        "time": "04:00",
+        "currency": "AUD",
+        "title": "Employment Change",
+        "title_en": "Employment Change",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "21.5K",
+        "previous": "-43.5K"
+      },
+      {
+        "time": "04:00",
+        "currency": "AUD",
+        "title": "نرخ بیکاری",
+        "title_en": "Unemployment Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.9%",
+        "previous": "4.9%"
+      },
+      {
+        "time": "14:45",
+        "currency": "EUR",
+        "title": "EU Economic Summit",
+        "title_en": "EU Economic Summit",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "15:30",
+        "currency": "GBP",
+        "title": "Monetary Policy Summary",
+        "title_en": "Monetary Policy Summary",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "15:30",
+        "currency": "GBP",
+        "title": "MPC Official Bank Rate Votes",
+        "title_en": "MPC Official Bank Rate Votes",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "5-0-4",
+        "previous": "9-0-0"
+      },
+      {
+        "time": "15:30",
+        "currency": "GBP",
+        "title": "Official Bank Rate",
+        "title_en": "Official Bank Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "time": "16:45",
+        "currency": "EUR",
+        "title": "Main Refinancing Rate",
+        "title_en": "Main Refinancing Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "2.90%",
+        "previous": "2.65%"
+      },
+      {
+        "time": "16:45",
+        "currency": "EUR",
+        "title": "Monetary Policy Statement",
+        "title_en": "Monetary Policy Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "Philly Fed Manufacturing Index",
+        "title_en": "Philly Fed Manufacturing Index",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "12.3",
+        "previous": "6.3"
+      },
+      {
+        "time": "17:15",
+        "currency": "EUR",
+        "title": "بانک مرکزی اروپا (ECB Press Conference)",
+        "title_en": "ECB Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
       }
     ]
   },
