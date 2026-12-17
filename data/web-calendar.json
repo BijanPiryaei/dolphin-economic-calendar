@@ -1,114 +1,9 @@
 {
-  "updated_at": "2026-12-16T23:10:37+03:30",
+  "updated_at": "2026-12-17T23:10:38+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-16",
-    "jalali": "چهارشنبه 25 آذر 1405",
-    "events": [
-      {
-        "time": "10:30",
-        "currency": "GBP",
-        "title": "CPI y/y",
-        "title_en": "CPI y/y",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "3.7%",
-        "previous": "3.6%"
-      },
-      {
-        "time": "11:45",
-        "currency": "EUR",
-        "title": "شاخص مدیران خرید (French Flash Manufacturing PMI)",
-        "title_en": "French Flash Manufacturing PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "47.9",
-        "previous": "47.9"
-      },
-      {
-        "time": "11:45",
-        "currency": "EUR",
-        "title": "شاخص مدیران خرید (French Flash Services PMI)",
-        "title_en": "French Flash Services PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "48.1",
-        "previous": "46.6"
-      },
-      {
-        "time": "12:00",
-        "currency": "EUR",
-        "title": "شاخص مدیران خرید (German Flash Manufacturing PMI)",
-        "title_en": "German Flash Manufacturing PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "54.8",
-        "previous": "55.0"
-      },
-      {
-        "time": "12:00",
-        "currency": "EUR",
-        "title": "شاخص مدیران خرید (German Flash Services PMI)",
-        "title_en": "German Flash Services PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "54.6",
-        "previous": "54.0"
-      },
-      {
-        "time": "13:00",
-        "currency": "GBP",
-        "title": "شاخص مدیران خرید (Flash Manufacturing PMI)",
-        "title_en": "Flash Manufacturing PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "52.9",
-        "previous": "52.7"
-      },
-      {
-        "time": "13:00",
-        "currency": "GBP",
-        "title": "شاخص مدیران خرید (Flash Services PMI)",
-        "title_en": "Flash Services PMI",
-        "importance": 2,
-        "importance_fa": "مهم",
-        "actual": "-",
-        "forecast": "53.0",
-        "previous": "52.0"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "خرده‌فروشی (Core Retail Sales m/m)",
-        "title_en": "Core Retail Sales m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "-0.1%",
-        "previous": "0.6%"
-      },
-      {
-        "time": "17:00",
-        "currency": "USD",
-        "title": "خرده‌فروشی (Retail Sales m/m)",
-        "title_en": "Retail Sales m/m",
-        "importance": 3,
-        "importance_fa": "بسیارمهم",
-        "actual": "-",
-        "forecast": "0.0%",
-        "previous": "0.2%"
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-17",
     "jalali": "پنجشنبه 26 آذر 1405",
     "events": [
@@ -232,6 +127,89 @@
         "actual": "-",
         "forecast": "-",
         "previous": "-"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-18",
+    "jalali": "جمعه 27 آذر 1405",
+    "events": [
+      {
+        "time": "07:00",
+        "currency": "JPY",
+        "title": "بانک مرکزی ژاپن (BOJ Policy Rate)",
+        "title_en": "BOJ Policy Rate",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "<1.50%",
+        "previous": "<1.25%"
+      },
+      {
+        "time": "07:00",
+        "currency": "JPY",
+        "title": "Monetary Policy Statement",
+        "title_en": "Monetary Policy Statement",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "10:00",
+        "currency": "JPY",
+        "title": "بانک مرکزی ژاپن (BOJ Press Conference)",
+        "title_en": "BOJ Press Conference",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "10:30",
+        "currency": "GBP",
+        "title": "خرده‌فروشی (Retail Sales m/m)",
+        "title_en": "Retail Sales m/m",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-0.3%",
+        "previous": "0.7%"
+      },
+      {
+        "time": "14:45",
+        "currency": "EUR",
+        "title": "EU Economic Summit",
+        "title_en": "EU Economic Summit",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "-"
+      },
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "Revised UoM Consumer Sentiment",
+        "title_en": "Revised UoM Consumer Sentiment",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "55.8",
+        "previous": "55.7"
+      },
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "Revised UoM Inflation Expectations",
+        "title_en": "Revised UoM Inflation Expectations",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "-",
+        "previous": "3.5%"
       }
     ]
   },
