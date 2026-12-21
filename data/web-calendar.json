@@ -1,17 +1,29 @@
 {
-  "updated_at": "2026-12-20T23:10:48+03:30",
+  "updated_at": "2026-12-21T23:10:42+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-20",
-    "jalali": "یکشنبه 29 آذر 1405",
-    "events": []
-  },
-  "tomorrow": {
     "date": "2026-12-21",
     "jalali": "دوشنبه 30 آذر 1405",
     "events": []
+  },
+  "tomorrow": {
+    "date": "2026-12-22",
+    "jalali": "سه‌شنبه 1 دی 1405",
+    "events": [
+      {
+        "time": "18:30",
+        "currency": "USD",
+        "title": "CB Consumer Confidence",
+        "title_en": "CB Consumer Confidence",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "101.6",
+        "previous": "103.3"
+      }
+    ]
   },
   "site": "https://dolphintraders.ir",
   "telegram": "https://t.me/DolphinTraders_ir"
