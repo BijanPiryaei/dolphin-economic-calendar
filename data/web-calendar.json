@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-21T23:10:42+03:30",
+  "updated_at": "2026-12-22T23:10:42+03:30",
   "timezone": "Asia/Tehran",
   "source": "Forex Factory public calendar",
   "disclaimer": "توصیه مالی نیست",
   "today": {
-    "date": "2026-12-21",
-    "jalali": "دوشنبه 30 آذر 1405",
-    "events": []
-  },
-  "tomorrow": {
     "date": "2026-12-22",
     "jalali": "سه‌شنبه 1 دی 1405",
     "events": [
@@ -22,6 +17,56 @@
         "actual": "-",
         "forecast": "101.6",
         "previous": "103.3"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-23",
+    "jalali": "چهارشنبه 2 دی 1405",
+    "events": [
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "Core PCE Price Index m/m",
+        "title_en": "Core PCE Price Index m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "تولید ناخالص داخلی (Final GDP q/q)",
+        "title_en": "Final GDP q/q",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      },
+      {
+        "time": "17:00",
+        "currency": "CAD",
+        "title": "تولید ناخالص داخلی (GDP m/m)",
+        "title_en": "GDP m/m",
+        "importance": 3,
+        "importance_fa": "بسیارمهم",
+        "actual": "-",
+        "forecast": "0.2%",
+        "previous": "-0.3%"
+      },
+      {
+        "time": "17:00",
+        "currency": "USD",
+        "title": "تولید ناخالص داخلی (Final GDP Price Index q/q)",
+        "title_en": "Final GDP Price Index q/q",
+        "importance": 2,
+        "importance_fa": "مهم",
+        "actual": "-",
+        "forecast": "1.9%",
+        "previous": "1.9%"
       }
     ]
   },
